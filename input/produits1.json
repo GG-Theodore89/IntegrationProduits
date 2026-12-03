@@ -1,0 +1,4 @@
+[
+    {"id": 1, "nom": "Clavier", "prix": 150, "description": "Clavier USB"},
+    {"id": 2, "nom": "Souris", "prix": 80, "description": "Souris sans fil"}
+]
